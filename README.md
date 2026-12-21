@@ -16,13 +16,16 @@ TypeScript, Python, Java, React, Linux, Docker.
 - **[Ana Gonda Calculator](https://github.com/ashik-maybe/anagonda-calculator-app)** Land-share calculator for Bangladeshi deeds. Exact fractions instead of rounded decimals, backed by 174 tests. Runs fully offline.
 - **[Combined yt-dlp and ffmpeg wrapper](https://github.com/ashik-maybe/yt-dlp-ffmpeg-combined-wrapper)** A terminal tool that plans, reviews, and runs media jobs, with dry-run by default and released Linux binaries.
 - **[OpenCode system metrics plugin](https://github.com/ashik-maybe/opencode-v2-system-metrics-sidebar-plugin)** CPU, memory, network, and disk metrics in the OpenCode TUI sidebar, using the active theme.
+- **[pi-tokens.bd](https://github.com/ashik-maybe/pi-tokens.bd)** Pi provider extension for tokens.bd: live catalog pricing, role ladders, plan-aware routing and usage alerts. The [system metrics widget](https://github.com/ashik-maybe/pi-system-metrics-widget) adds a compact CPU and memory line to the editor.
 - **[BDIX Live Server Tests](https://github.com/ashik-maybe/bdix-ftp-server-tester)** Async Python CLI that checks 886 BDIX FTP and media servers, because the community list is mostly stale.
 - **[Frog Contribution Graph](https://github.com/ashik-maybe/frog-contribution-graph)** A GitHub Action that draws your contribution graph as a Bangladeshi pond, with a frog hopping your commits. On the Marketplace.
 - **[React TV Remote](https://github.com/ashik-maybe/tv-remote-web)** Controls my Android TV over the local network using Google's own remote protocol. No TV app and no cloud.
 
 ## Also around
 
-I also maintain [Fedora post-install scripts](https://github.com/ashik-maybe/fedora-postsetup) with `--dry-run` everywhere and six [classless CSS frameworks](https://github.com/ashik-maybe/material-you-3-css).
+I also maintain [Fedora](https://github.com/ashik-maybe/fedora-postsetup) and [openSUSE](https://github.com/ashik-maybe/opensuse-postsetup) post-install scripts with `--dry-run` everywhere.
+Six classless CSS frameworks: [Material You 3](https://github.com/ashik-maybe/material-you-3-css), [Bauhaus](https://github.com/ashik-maybe/bauhaus-classless-css), [neo-brutalist](https://github.com/ashik-maybe/neobrutalist-classless-css), [Metro](https://github.com/ashik-maybe/metro-classless-css), [Apple](https://github.com/ashik-maybe/apple-classless-css) and [minimalist mono](https://github.com/ashik-maybe/minimalist-mono-classless-css).
+My desktop setup is Stow-managed and split by session: [current dotfiles](https://github.com/ashik-maybe/dotfiles), [Umbriel + Noctalia](https://github.com/ashik-maybe/dotfiles-umbriel), [Niri + Noctalia](https://github.com/ashik-maybe/dotfiles-niri-noctalia).
 One-command Bangla typing for [Fedora](https://github.com/ashik-maybe/bangla-typing-for-fedora) and [Ubuntu, Mint and Debian](https://github.com/ashik-maybe/bangla-typing-for-ubuntu) sets up IBus and Fcitx5 with verified packages.
 
 ---

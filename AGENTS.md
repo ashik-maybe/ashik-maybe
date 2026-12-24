@@ -46,12 +46,18 @@ Do not reopen these unless the author asks.
 - Keep the pronunciation note in the h1 and the meme with its caption.
 - Contact links stay plain.
 - No badges, stats cards, tables, or snake animations.
-- Secondary work goes under "Also around".
+- The page has three h2 sections in this order: "Projects", then "Open source
+  contributions", then "Also around". The author's own work comes before
+  contributions to others' projects.
+- Contributions to others' projects belong under "Open source contributions",
+  one bullet per merged pull request. Do not mix them into "Projects".
+- Secondary work goes under "Also around" as one bullet per line, not prose.
 - Link each of the six classless CSS frameworks individually: Material You 3,
   Bauhaus, neo-brutalist, Metro, Apple, and minimalist mono.
 - Dotfiles belong on the page: `dotfiles`, `dotfiles-umbriel`, and
   `dotfiles-niri-noctalia`.
-- Do not reorder the main list just to match dates.
+- Do not reorder the main list just to match dates. Reordering by strength of
+  evidence is fine.
 
 ## Decide or ask
 
@@ -66,11 +72,16 @@ If no one can answer, make no change to that item and report it.
 
 ## Structure and form
 
-- Order: short introduction, work, secondary notes, then decoration.
+- Order: short introduction, "Projects", "Open source contributions",
+  "Also around", then decoration.
+- Optimize for scanning. The introduction, stack, availability, and contact
+  links should fit in the first screen.
 - Order projects by strength of evidence (shipped releases, merged work,
   tests, real use), not by date.
 - Each project gets a link and a short, plain description of what it does.
-- Keep secondary notes brief.
+  Aim for about 12 to 18 words that keep the evidence (releases, tests,
+  offline). Do not let a bullet turn into a paragraph.
+- Keep secondary notes brief. Use a list, not prose paragraphs.
 - GitHub-flavored Markdown with basic inline HTML. No custom CSS, scripts, or
   remote embeds.
 - One h1, then h2 sections. No skipped levels.
